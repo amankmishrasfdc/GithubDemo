@@ -1,0 +1,205 @@
+# Salesforce Developer → Architect Journey 🚀
+
+This repository documents my journey from **Salesforce Developer to Principal / Technical Architect**.
+It contains hands-on practice, code samples, design exercises, and mini-projects focused on mastering Salesforce platform architecture.
+
+---
+
+## 🎯 Objective
+
+The goal of this repository is to:
+
+* Strengthen **Apex backend expertise**
+* Build strong **system design skills**
+* Practice **LWC & integration patterns**
+* Prepare for **Salesforce Architect-level interviews**
+* Document **real-world architectural patterns**
+
+---
+
+## 🧠 Learning Roadmap
+
+### Phase 1 — Core Apex Mastery
+
+Focus on backend fundamentals.
+
+Topics:
+
+* Apex Collections
+* Bulkification
+* Exception Handling
+* JSON Serialization / Deserialization
+* Dynamic Apex
+* Governor Limits optimization
+
+Practice:
+
+* Apex utility classes
+* Data processing services
+* Trigger frameworks
+
+Folder:
+
+```
+apex-core/
+```
+
+---
+
+### Phase 2 — Platform Patterns
+
+Learning scalable Salesforce design.
+
+Topics:
+
+* Trigger Framework
+* Service Layer Pattern
+* Domain Layer Pattern
+* Selector Pattern
+* Unit Of Work
+* Dependency Injection
+
+Folder:
+
+```
+apex-patterns/
+```
+
+---
+
+### Phase 3 — Lightning Web Components
+
+Topics:
+
+* LWC communication patterns
+* Apex + LWC integration
+* Performance optimization
+* Reusable component architecture
+
+Projects:
+
+* Account Explorer
+* Dynamic Data Table
+* Metadata driven UI
+
+Folder:
+
+```
+lwc-projects/
+```
+
+---
+
+### Phase 4 — Integrations
+
+Topics:
+
+* REST APIs
+* Named Credentials
+* Platform Events
+* Queueable & Future callouts
+* External Services
+
+Projects:
+
+* External API integration
+* Async processing pipeline
+
+Folder:
+
+```
+integrations/
+```
+
+---
+
+### Phase 5 — Architecture Practice
+
+Focus on architect-level thinking.
+
+Topics:
+
+* Data modeling strategies
+* Large data volume handling
+* Sharing & security architecture
+* Integration architecture
+* Performance & scalability
+
+Exercises:
+
+* System design scenarios
+* Architecture decision documents
+
+Folder:
+
+```
+architecture-design/
+```
+
+---
+
+## 🛠 Technologies Used
+
+* Apex
+* Lightning Web Components (LWC)
+* Salesforce DX (SFDX)
+* SOQL / SOSL
+* REST APIs
+* Git
+
+---
+
+## 📂 Repository Structure
+
+```
+salesforce-architect-journey
+│
+├── apex-core
+├── apex-patterns
+├── lwc-projects
+├── integrations
+├── architecture-design
+├── interview-questions
+└── system-design
+```
+
+---
+
+## 📈 Goals
+
+* Solve **100+ Apex problems**
+* Build **10 LWC projects**
+* Implement **5 integration systems**
+* Practice **20 architecture scenarios**
+* Master **Salesforce platform scalability**
+
+---
+
+## 🧪 Practice Philosophy
+
+Instead of only learning theory, this repository focuses on:
+
+* Real coding practice
+* Reusable design patterns
+* System design thinking
+* Production-ready architecture
+
+---
+
+## 🤝 Contributions
+
+This is primarily a **personal learning repository**, but ideas and improvements are welcome.
+
+---
+
+## 📌 Author
+
+**Aman Kumar Mishra**
+
+Salesforce Developer | Aspiring Salesforce Architect
+
+---
+
+## ⭐ If you find this helpful
+
+Consider starring the repository.
